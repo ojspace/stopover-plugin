@@ -2,6 +2,10 @@
 
 Get mobile data for your trip without leaving the conversation. Ask Claude for an eSIM for where you're going, and it compares current plans, gives you a USD quote, and opens a secure Stripe checkout when you say you want to buy. After you pay, it gives you iPhone and Android install steps. You can also check how much data is left on your eSIMs, top one up, and search cheap one-way flights and long-layover stopovers.
 
+## Install
+
+Add Stopover eSIM from Claude's plugin directory. To use only the connector, add `https://esim.stopover.fans/mcp` as a custom connector.
+
 ## Use it
 
 - "I'm going to Japan for 10 days, which eSIM should I get?"

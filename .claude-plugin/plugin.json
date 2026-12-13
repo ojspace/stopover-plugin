@@ -16,5 +16,6 @@
     "roaming",
     "flights",
     "stopover"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png"
 }
