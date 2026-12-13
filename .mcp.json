@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "stopover": {
+      "type": "http",
+      "url": "https://esim.stopover.fans/mcp"
+    }
+  }
+}

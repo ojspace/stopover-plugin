@@ -1,0 +1,20 @@
+{
+  "name": "stopover-esim",
+  "displayName": "Stopover eSIM",
+  "version": "1.0.0",
+  "description": "Get a travel eSIM for your trip in a few messages: compare plans, pay on a secure Stripe page, install on iPhone or Android, and top up data. Also finds cheap flights and long-layover stopovers.",
+  "author": {
+    "name": "Stopover",
+    "url": "https://stopover.fans"
+  },
+  "homepage": "https://stopover.fans/mcp",
+  "privacyPolicyUrl": "https://stopover.fans/privacy",
+  "license": "MIT",
+  "keywords": [
+    "esim",
+    "travel",
+    "roaming",
+    "flights",
+    "stopover"
+  ]
+}
