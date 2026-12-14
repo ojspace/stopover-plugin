@@ -1,8 +1,8 @@
 {
   "name": "stopover-esim",
   "displayName": "Stopover eSIM",
-  "version": "1.0.0",
-  "description": "Get a travel eSIM for your trip in a few messages: compare plans, pay on a secure Stripe page, install on iPhone or Android, and top up data. Also finds cheap flights and long-layover stopovers.",
+  "version": "1.0.1",
+  "description": "Get a travel eSIM for your trip in a few messages: compare plans, pay on a secure Stripe page, install on iPhone or Android, and top up data. Also finds cheap flights and long-layover stopovers. Flight results include affiliate booking links to Kiwi.com and Skyscanner that earn Stopover a commission.",
   "author": {
     "name": "Mosaic Lab",
     "url": "https://stopover.fans"
